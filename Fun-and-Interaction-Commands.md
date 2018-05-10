@@ -15,16 +15,24 @@
 |`discordmeme`| Shows you a random Discord meme.|
 |`omaewa`| Shows you the Omae wa ou shindeiru Meme from Fist of The North Star.|
 |`deredere`| Shows you a random DereDere Picture. DereDeres are usually kind, cheerful, and energetic. In falling in love. they are the most normal in Saya's Opinion.|
+|`moarneko`| Shows you a random Kemonomimi Picture~|
+|`thatslewd`| Shows you a random That's Lewd Picture~|
+|`rem`| Shows you a random Rem Picture~|
+|`megumin`| Shows you a random Megumin Picture~|
 |`agreed`| Shows you a picture that agrees on something.|
+|`smile`| Shows you a picture that Smiles~|
+|`greet`| Shows you a picture that Greets~|
+|`stares`| Shows you a picture that Stares~|
+|`blush`|Shows you a picture that Blushes~|
 |`eyyy`| Shows you a picture that dabs.|
 |`think`| Shows you a picture about thinking on something.|
 |`pout`| Shows you a picture that pouts.|
 |`shrug`| Shows you a picture that shrugs.|
 |`sleepy`| Shows you a character that is sleepy.|
-|`hug`| Hugs the mentioned user (has it's default response if you did not mention anyone)|
-|`kiss`| Kiss the mentioned user (has it's default response if you did not mention anyone)|
-|`poke`| Pokes the mentioned user (has it's default response if you did not mention anyone)|
-|`pat`| Pats the mentioned user (has it's default response if you did not mention anyone)|
-|`tickle`| Tickles the mentioned user (has it's default response if you did not mention anyone)|
-|`slap`| Slap the mentioned user (has it's default response if you did not mention anyone)|
-|`cuddle`| Cuddles the mentioned user (has it's default response if you did not mention anyone)|
+|`hug`| Hugs the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`kiss`| Kiss the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`poke`| Pokes the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`pat`| Pats the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`tickle`| Tickles the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`slap`| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`cuddle`| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|

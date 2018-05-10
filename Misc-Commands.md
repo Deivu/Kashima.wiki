@@ -10,8 +10,8 @@
 |`invitebusterlv`| Kashima will set the Level of the Invite Buster Module (Level 1 - 3) _(See note 1)_.|
 |`welcomeset`| Kashima will set whether to turn the Welcome Module on/off in a server.|
 |`modlogset`| Kashima will set whether to turn the Mod-Log Module on/off in the server.|
-|`modlogch`| Kashima will set the mod-log channel depending on what you want. Has the default of #kashima-log channel.|
-|`welcomech`| Kashima will set the Welcome Channel depending on what you want. Has the default of #welcome channel.|
+|`modlogch`| Kashima will set the mod-log channel depending on what you want. Has the default of **#kashima-log channel**.|
+|`welcomech`| Kashima will set the Welcome Channel depending on what you want. Has the default of **#welcome** channel.|
 |`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server _(See note 2)_.|
 
 

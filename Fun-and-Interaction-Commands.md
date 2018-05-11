@@ -14,7 +14,7 @@
 |`shindeiru`| Shows you a random Wasted Meme.|
 |`discordmeme`| Shows you a random Discord meme.|
 |`omaewa`| Shows you the Omae wa ou shindeiru Meme from Fist of The North Star.|
-|`deredere`| Shows you a random DereDere Picture. DereDeres are usually kind, cheerful, and energetic. In falling in love. they are the most normal in Saya's Opinion.|
+|`deredere`| Shows you a random deredere picture. Derederes are usually kind, cheerful, and energetic especially when they fall in love. they are the most normal archetype in Saya's Opinion.|
 |`moarneko`| Shows you a random Kemonomimi Picture~|
 |`thatslewd`| Shows you a random That's Lewd Picture~|
 |`rem`| Shows you a random Rem Picture~|

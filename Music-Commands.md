@@ -8,6 +8,7 @@ Currently only supports YouTube.
 |`skip`| Skips the current song and plays the next in queue.|
 |`stop`| Stops the music and removes all the songs from queue.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
+|`shuffle`| Shuffles the queue, except the Now Playing and the song after it.|
 
 ## Notes:
 >For playlist make sure the link format is something like `https://www.youtube.com/playlist?list="playlist id is here"`.

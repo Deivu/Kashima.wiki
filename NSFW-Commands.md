@@ -9,5 +9,5 @@
 |`oppai`| This is where Kashima will show you some jiggly oppais. I'm sure Issei would love this!|
 |`hentai`| Random hentai GIF/pictures.|
 |`lesbian`| I... I can't bring myself to write this...|
-|`blowjob`| I know this is your dream after all.|
-|lewdshima`| Ufufufufu Teitoku, this is some freebies for you~|
+|`blowjob`| I know this is your dream after all~|
+|`lewdshima`| Ufufufufu Teitoku, this is some freebies for you~|

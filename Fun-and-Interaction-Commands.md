@@ -38,3 +38,10 @@
 |`cuddle`| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
 |`lolicard` *mention*| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
 |`trashify` *mention*| Trashify the mentioned user!| 
+|`trap`| **Smile, sweet, sister, sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
+|`realcat`| Who said we only have Nekopara installed!?|
+|`realdog`| You know what this command is for, do you?|
+|`haha`| You're a real retard if you don't know this.|
+|`dance`| This too.|
+|`cry`| This also. You did it when you're young.|
+|`bite` *mention*| If you don't know what is this command for, don't eat.|

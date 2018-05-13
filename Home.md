@@ -22,14 +22,12 @@
 ### Command List:
 You can use the link below, or just use the menu at the right!
 * [[Commonly Used Commands]]
-* [[Fun and Interaction Commands]]
+* [[Fun Commands]]
 * [[Game Commands]]
 * [[Moderator Commands]]
 * [[Music Commands]]
 * [[NSFW Commands]]
 * [[Owner/Co Owner Commands]]
 * [[Misc Commands]]
-* [[Words or Quotes Commands]]
-
 
 **Have fun!**

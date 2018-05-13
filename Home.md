@@ -29,6 +29,7 @@ You can use the link below, or just use the menu at the right!
 * [[NSFW Commands]]
 * [[Owner/Co Owner Commands]]
 * [[Misc Commands]]
+* [[Words or Quotes Commands]]
 
 
 **Have fun!**

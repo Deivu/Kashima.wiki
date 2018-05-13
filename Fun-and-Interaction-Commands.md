@@ -36,3 +36,5 @@
 |`tickle`| Tickles the mentioned user (Defaults to Kashima if you did not mention anyone)|
 |`slap`| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
 |`cuddle`| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`lolicard` *mention*| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
+|`trashify` *mention*| Trashify the mentioned user!| 

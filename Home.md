@@ -1,4 +1,4 @@
-## "Teitoku! thanks for adding me. Training cruiser, Kashima, checking in! Ufufu."
+## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu ~"
 
 * Made from Javascript with Dedication and Love
 * Uses Discord.js as its Lib

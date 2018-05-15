@@ -22,6 +22,7 @@
 You can use the link below, or just use the menu at the right!
 * [[Commonly Used Commands]]
 * [[Fun Commands]]
+* [[Kashima's Voice Box]]
 * [[Game Commands]]
 * [[Moderator Commands]]
 * [[Music Commands]]

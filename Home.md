@@ -5,8 +5,9 @@
 * Ship-Girl Character From Kancolle 
 
 ### Features:
-* Has a Personality. 
 * 24/7 Guaranteed Uptime. 
+* Has a Personality. 
+* Official Voice Box of Kashima.
 * Configurable prefix. 
 * Configurable Welcome Messages. 
 * Enhanced Music Player to meet your needs. 

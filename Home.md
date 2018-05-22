@@ -1,4 +1,4 @@
-## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu ~"
+## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu"
 
 * Made from Javascript with Dedication and Love
 * Uses Discord.js as its Lib
@@ -7,15 +7,15 @@
 ### Features:
 * 24/7 Guaranteed Uptime. 
 * Has a Personality. 
-* Official Voice Box of Kashima.
+* Kashima's original Voice Box 
 * Configurable prefix. 
 * Configurable Welcome Messages. 
 * Enhanced Music Player to meet your needs. 
 * Lots of Fun Commands for you to Enjoy. 
+* Invite Buster™
 * Moderator Features. 
-* Invite Buster, automated Invite Link Moderation with Mod-Log Support. 
-* Mod-Log support to record your bans and kicks. 
-* AFK Command, Inform users that you are AFK. 
+* Mod-Logging.
+* AFK Notifications.
 * Osu! Standard and Mania Commands to check Your Stats. 
 * Not Safe For Work Commands.
 

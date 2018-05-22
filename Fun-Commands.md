@@ -39,7 +39,7 @@
 |Commands|Usage|
 |--------|-----|
 |`afk`| Kashima will set you AFK, Given the AFK module is enabled on the server.|
-|`ask`**question**| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
+|`ask`*question*| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
 |`avatar`*mention*| Shows you your avatar, and an another person's avatar if you mentioned someone.|
 |`thatslewd`| Shows you a random That's Lewd Picture~|
 |`haha`| Shows you a random Teehee Picture~|

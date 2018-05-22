@@ -3,7 +3,7 @@
 |Command|Usage|
 |-------|-----|
 |`cattext`| ヽ(=^･ω･^=)丿|
-|`owofy` **text**| owofy youw text ^w^|
+|`owofy` *text*| owofy youw text ^w^|
 |`fact`| Shows a random fact.|
 
 # Random Image Commands
@@ -31,8 +31,8 @@
 
 |Commands|Usage|
 |--------|-----|
-|`lolicard` **user**| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
-|`trashify` **user**| Trashify the mentioned user!| 
+|`lolicard` *user*| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
+|`trashify` *user*| Trashify the mentioned user!| 
 
 # Interaction Commands
 
@@ -40,7 +40,7 @@
 |--------|-----|
 |`afk`| Kashima will set you AFK, Given the AFK module is enabled on the server.|
 |`ask`**question**| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
-|`avatar`**mention**| Shows you your avatar, and an another person's avatar if you mentioned someone.|
+|`avatar`*mention*| Shows you your avatar, and an another person's avatar if you mentioned someone.|
 |`thatslewd`| Shows you a random That's Lewd Picture~|
 |`haha`| Shows you a random Teehee Picture~|
 |`dance`| Shows you a random Dancing Picture~|
@@ -55,11 +55,11 @@
 |`pout`| Shows you a random pout picture~|
 |`shrug`| Shows you a random shrug picture~|
 |`sleepy`| Shows you a random character that is sleepy~|
-|`hug`**mention**| Hugs the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
-|`kiss`**mention**| Kiss the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
-|`poke`**mention**| Pokes the mentioned user (Defaults to Kashima if you did not mention anyone)|
-|`pat`**mention**| Pats the mentioned user (Defaults to Kashima if you did not mention anyone)|
-|`tickle`**mention**| Tickles the mentioned user (Defaults to Kashima if you did not mention anyone)|
-|`slap`**mention**| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
-|`cuddle`**mention**| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
-|`bite` **mention**| Bites the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`hug`*mention*| Hugs the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`kiss`*mention*| Kiss the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`poke`*mention*| Pokes the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`pat`*mention*| Pats the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`tickle`*mention*| Tickles the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`slap`*mention*| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
+|`cuddle`*mention*| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`bite` *mention*| Bites the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|

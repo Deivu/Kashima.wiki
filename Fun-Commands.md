@@ -31,8 +31,8 @@
 
 |Commands|Usage|
 |--------|-----|
-|`lolicard` **mention**| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
-|`trashify` **mention**| Trashify the mentioned user!| 
+|`lolicard` **user**| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
+|`trashify` **user**| Trashify the mentioned user!| 
 
 # Interaction Commands
 

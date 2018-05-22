@@ -4,17 +4,24 @@ Currently only supports YouTube.
 
 |Commands|Usage|
 |--------|-----|
-|`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported.|
-|`skip`| Skips the current song and plays the next in queue.|
-|`stop`| Stops the music and removes all the songs from queue.|
+|`play` | Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1*|
+|`skip`| Skips the current song and plays the next in queue. *See Note 2*|
+|`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
 |`queue`| Shows the queued music and the Now Playing on your server.|
-|`shuffle`| Shuffles the queue, except the Now Playing and the song after it.|
+|`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
 
 ## Notes:
+### Note 1
+>Youtube Links, Mobile Youtube Links are supported and can be added to Queue.
+
 >For playlist make sure the link format is something like `https://www.youtube.com/playlist?list="playlist id is here"`.
 
 >For search, just use `play searchterm`.
 
+### Note 2
 >Kashima's Music is Revamped. You can only skip the songs you added and the Admins with Permission `Manage_Messages` can skip all the songs while the stop is limited to admins only, that also has the Permission `Manage_Messages`.
 
 >Kashima now Auto Leaves after 45 secs of Inactivity on the the Voice Channel
+
+### Note 3
+>The Shuffle Privilege is given to the one that requested the Now Playing Song on the Queue. But admins with permission `Manage_Messages` can shuffle the songs.

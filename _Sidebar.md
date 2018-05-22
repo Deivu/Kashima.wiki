@@ -1,4 +1,4 @@
-![Kashima](https://i.imgur.com/s15ixNu.png)
+![Kashima](https://i.imgur.com/9rAwl16.png)
 
 [![Discord Bots](https://discordbots.org/api/widget/424137718961012737.svg)](https://discordbots.org/bot/424137718961012737)
 

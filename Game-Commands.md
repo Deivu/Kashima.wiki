@@ -8,5 +8,5 @@ These commands are mostly for osu!. If you don't know what osu! is, check [this]
 |`osumania` *user* | Shows you your stats on osu! mania.|
 |`osumaniatop` *user* | Shows you your top play on osu! mania.|
 
-##Notes 
+## Notes 
 >*user* refers to your osu! username. (Eg: Rafis)

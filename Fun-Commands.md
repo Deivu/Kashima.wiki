@@ -12,8 +12,8 @@
 |--------|-----|
 |`neko`| Shows you a random anime neko.|
 |`waifuinsult`| Shows you a random waifu picture insult.|
-|`deletdes`| Shows you a delete this message meme.|
-|`no-u`| Shows you a random insult.|
+|`delet`| Shows you a delete this message meme.|
+|`nou`| Shows you a random insult.|
 |`yuupoi`| Shows you a random Yuudachi picture / GIF from Kancolle.|
 |`dorifto`| Shows you a random Initial D Dorifto / Reference.|
 |`shindeiru`| Shows you a random Wasted Meme.|
@@ -50,7 +50,7 @@
 |`greet`| Shows you a random Greet Picture~|
 |`stares`| Shows you a random Stare Picture~|
 |`blush`|Shows you a random Blush Picture~|
-|`eyyy`| Shows you a random dab eyyy Picture~|
+|`dab`| Shows you a random dab eyyy Picture~|
 |`think`| Shows you a random thinking picture~|
 |`pout`| Shows you a random pout picture~|
 |`shrug`| Shows you a random shrug picture~|

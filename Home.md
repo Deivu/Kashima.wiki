@@ -1,7 +1,6 @@
 ## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu"
 
 * Made from Javascript with Dedication and Love
-* Uses Discord.js as its Lib
 * Ship-Girl Character From Kancolle 
 
 ### Features:

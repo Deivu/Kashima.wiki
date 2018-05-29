@@ -1,22 +1,22 @@
 ## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu"
 
-* Made from Javascript with Dedication and Love
-* Ship-Girl Character From Kancolle 
+* Made with Javascript, dedication and love!
+* Ship-Girl character From Kancolle!
 
 ### Features:
-* 24/7 Guaranteed Uptime. 
-* Has a Personality. 
-* Kashima's original Voice Box 
+* 24/7 Guaranteed uptime (Except maintenance).
+* Has a personality. 
+* Kashima's original Voice Box.
 * Configurable prefix. 
-* Configurable Welcome Messages. 
-* Enhanced Music Player to meet your needs. 
-* Lots of Fun Commands for you to Enjoy. 
-* Invite Buster™
-* Moderator Features. 
-* Mod-Logging.
-* AFK Notifications.
-* Osu! Standard and Mania Commands to check Your Stats. 
-* Not Safe For Work Commands.
+* Configurable welcome messages. 
+* Enhanced music player to meet your needs. 
+* Lots of fun commands for you to enjoy. 
+* Invite Buster™.
+* Moderator features. 
+* Mod-logging.
+* AFK notifications.
+* osu! Standard and Mania commands to check your stats. 
+* Not Safe For Work (NSFW) commands.
 
 ### Command List:
 You can use the link below, or just use the menu at the right!

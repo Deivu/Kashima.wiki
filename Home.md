@@ -9,6 +9,7 @@
 * Kashima's original Voice Box.
 * Configurable prefix. 
 * Configurable welcome messages. 
+* LISTEN.moe Capabilty.
 * Enhanced music player to meet your needs. 
 * Lots of fun commands for you to enjoy. 
 * Invite Buster™.

@@ -5,6 +5,8 @@
 |`cattext`| ヽ(=^･ω･^=)丿|
 |`owofy` *text*| owofy youw text ^w^|
 |`fact`| Shows a random fact.|
+|`urban`| Searches the word you specified on Urban Dictionary.|
+|`why`| Shows a random Just Why question.|
 
 # Random Image Commands
 
@@ -33,6 +35,8 @@
 |--------|-----|
 |`lolicard` *user*| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
 |`trashify` *user*| Trashify the mentioned user!| 
+|`mcachievement` *text*| Generates a custom Achievement Get Minecraft picture with the *text* as it's content.|
+|`belike` *name* *m/f* | Generates a random Be like Bill meme, changing the name on whatever you like.|
 
 # Interaction Commands
 

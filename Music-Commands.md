@@ -1,6 +1,6 @@
 # Music Commands
 
-Currently only supports YouTube.
+Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 
 |Commands|Usage|
 |--------|-----|
@@ -9,6 +9,9 @@ Currently only supports YouTube.
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
+|`playmoe` *jp/kr*| Lets Kashima stream the Internet Radio, [LISTEN.moe](https://listen.moe).|
+|`stopmoe`| Stops the [LISTEN.moe](https://listen.moe) stream, given that you are the one that invoked it. Kashima also auto-leaves if no one is in the voice channel.|
+|`npmoe`| Shows you the Now Playing Song of [LISTEN.moe](https://listen.moe), Depending on the radio you specified in `playmoe`.|
 
 ## Notes:
 ### Note 1

@@ -1,5 +1,6 @@
 # Game Commands
 These commands are mostly for [osu!](https://osu.ppy.sh/home).
+
 |Commands|Usage|
 |--------|-----|
 |`osu`| Shows you your stats on osu! Standard.|

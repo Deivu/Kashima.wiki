@@ -42,7 +42,7 @@
 
 |Commands|Usage|
 |--------|-----|
-|`afk` *message*| Kashima will set you AFK, Given the AFK module is enabled on the server. Kashima will send the message when the user is mentioned.|
+|`afk` *message*| Kashima will set you AFK, Given the AFK module is enabled on the server. Kashima will send the message when the you are mentioned.|
 |`ask`*question*| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
 |`avatar`*mention*| Shows you your avatar, and an another person's avatar if you mentioned someone.|
 |`thatslewd`| Shows you a random That's Lewd Picture~|

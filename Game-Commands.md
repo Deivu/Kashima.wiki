@@ -1,9 +1,8 @@
 # Game Commands
-These commands are mostly for osu!. If you don't know what osu! is, check [this](https://osu.ppy.sh/home) out!
-
+These commands are mostly for [osu!](https://osu.ppy.sh/home).
 |Commands|Usage|
 |--------|-----|
-|`osu`| Shows you your stats on osu! standard.|
-|`osutop`| Shows you your top play on osu! standard.|
-|`osumania`| Shows you your stats on osu! mania.|
-|`osumaniatop`| Shows you your top play on osu! mania.|
+|`osu`| Shows you your stats on osu! Standard.|
+|`osutop`| Shows you your top play on osu! Standard.|
+|`osumania`| Shows you your stats on osu! Mania.|
+|`osumaniatop`| Shows you your top play on osu! Mania.|

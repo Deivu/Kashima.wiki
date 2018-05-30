@@ -13,5 +13,3 @@
 
 ## Notes
 > Kashima won't play these Voice Box Commands when someone is using her music player.
-
-> Using a new Voice Box Command when she's still playing the old Voice Box, will stop the playback.

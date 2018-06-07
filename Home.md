@@ -20,7 +20,7 @@
 * Not Safe For Work (NSFW) commands.
 
 ### Command List:
-You can also use [prefix]help <command> for detailed info about the command.
+You can also use [prefix]help {command} for detailed info about the command.
 * [[Commonly Used Commands]]
 * [[Fun Commands]]
 * [[Kashima's Voice Box]]

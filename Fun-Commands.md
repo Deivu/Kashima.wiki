@@ -37,6 +37,25 @@
 |`trashify`| Trashify the mentioned user!| 
 |`mcachievement`| Generates a custom Achievement Get Minecraft picture with the *text* as it's content.|
 |`belike`| Generates a random Be like Bill meme, changing the name on whatever you like.|
+|`stepped`| Generates a stepped picture based on the avatar of the user you mentioned.|
+|`facepalm`| Generate a facepalm picture. Can work with or without mention, defaults on your avatar if there is no mention.|
+|`blame`| Blames the user you mentioned.|
+|`pls`| Ask nicely with the user you mentioned with pls.|
+|`triggered`| Generates a Triggered picture based on your avatar or the user you mentioned.|
+|`wanted`| Generates a Wanted picture based on your avatar or the user you mentioned.|
+|`karen`| Generates a What Karen has picture based on your avatar or the user you mentioned.|
+|`challenge`| Generates a new challnger arrived picture based on your avatar or the user you mentioned.|
+|`garbage`| Generates a Garbage Picture based on your avatar or the user you mentioned.|
+|`crush`| Generates a Picture of you and your crush based on your avatar.|
+
+# GIPHY Commands
+
+|Commands|Usage|
+|--------|-----|
+|`giphysearch`| Searches GIPHY for a random GIF that matches your Search Term.|
+|`giphytrending`| Shows you a random GIF based on what GIFs are trending on GIPHY.|
+|`fbi`| Searches GIPHY for a random FBI Raid GIF.|
+|`police`| Searches GIPHY for a random Police GIF.|
 
 # Interaction Commands
 
@@ -44,7 +63,6 @@
 |--------|-----|
 |`afk`| Kashima will set you AFK, Given the AFK module is enabled on the server. Kashima will send the message when the you are mentioned.|
 |`ask`| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
-|`avatar`| Shows you your avatar, and an another person's avatar if you mentioned someone.|
 |`thatslewd`| Shows you a random That's Lewd Picture~|
 |`haha`| Shows you a random Teehee Picture~|
 |`dance`| Shows you a random Dancing Picture~|
@@ -67,3 +85,11 @@
 |`slap`| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
 |`cuddle`| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
 |`bite`| Bites the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+
+# Avatar Commands
+
+|Commands|Usage|
+|--------|-----|
+|`avatar`| Shows you your avatar, and an another person's avatar if you mentioned someone.|
+|`greyscale`| Shows you your avatar with Greyscale filter.|
+|`invert`| Shows you your avatar with Invert filter.|

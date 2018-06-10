@@ -10,3 +10,4 @@
 |`hentai`| Random hentai GIF/pictures.|
 |`blowjob`| I know this is your dream after all~|
 |`lewdshima`| Ufufufufu Teitoku, this is some freebies for you~|
+|`lewdmato`| Not contented with Kashima? Here have some Yamato lewds ( ͡° ͜ʖ ͡°)|

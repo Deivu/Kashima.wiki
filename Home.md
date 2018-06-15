@@ -31,4 +31,9 @@ You can also use [prefix]help {command} for detailed info about the command.
 * [[Owner/Co Owner Commands]]
 * [[Misc Commands]]
 
+
+### Questions? Check the link below!
+
+[[FAQ: Facts and Questions (Or whatever you want to call it)]]
+
 **Have fun!**

@@ -4,6 +4,7 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 
 |Commands|Usage|
 |--------|-----|
+|`join`| The starting point of Kashima's Player, makes her join the voice channel where you are in.|
 |`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1*|
 |`skip`| Skips the current song and plays the next in queue. *See Note 2*|
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2*|

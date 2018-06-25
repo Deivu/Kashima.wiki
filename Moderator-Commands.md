@@ -2,7 +2,6 @@
 
 |Commands|Usage|
 |--------|-----|
-|`clearmsg`| Kashima will delete the last 2-100 messages in the channel where you used this.|
 |`purgemsg`| Kashima will bulk-delete the last 2-100 messages in the channel where you used this.|
 |`kick`| Kicks someone out of your server.|
 |`ban`| Bans someoone from your server.|

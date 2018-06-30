@@ -19,6 +19,10 @@
 * osu! Standard and Mania commands to check your stats. 
 * Not Safe For Work (NSFW) commands.
 
+### Questions? Check the link below!
+
+[[FAQ: Facts and Questions (Or whatever you want to call it)]]
+
 ### Command List:
 You can also use [prefix]help {command} for detailed info about the command.
 * [[Commonly Used Commands]]
@@ -30,10 +34,5 @@ You can also use [prefix]help {command} for detailed info about the command.
 * [[NSFW Commands]]
 * [[Owner/Co Owner Commands]]
 * [[Misc Commands]]
-
-
-### Questions? Check the link below!
-
-[[FAQ: Facts and Questions (Or whatever you want to call it)]]
 
 **Have fun!**

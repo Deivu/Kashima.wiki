@@ -2,14 +2,28 @@
 
 |Command|Usage|
 |-------|-----|
-|`kashimaidle`| What Kashima says when she has nothing to do. |
-|`aboutme`| Kashima narrating some info about her. |
-|`myname`| Kashima narrating her name. |
-|`arigatou`| Kashima saying 'Thank you'. |
-|`haihai`| Kashima's Welcome to the new members. |
-|`bestkashima`| Kashima when she expresses her gratitude on being the MVP. |
-|`promising`| Kashima when she expresses her happiness. |
-|`married`| Kashima's secretary quote on Kancolle when you are married to her. |
+|`voicequote`| Plays a specific Kashima's Voicebox. *See Read Me #1*  |
 
 ## Notes
 > Kashima won't play these Voice Box Commands when someone is using her music player.
+
+## Read Me #1
+> Command Usage, `voiceqoute <Voice Box>`. Example, `+voicequote about` where in + is prefix, about is the voicebox.
+
+> <Voice Box> that she accepts, 
+
+• idle      :: Kashima's Idle Quote.
+
+• about     :: Kashima's Whereabouts.
+
+• shipname  :: Kashima's Ship-name.
+
+• thankyou  :: Kashima's Thank You. 
+
+• greet     :: Kashima's Welcome.
+
+• bestgirl  :: Kashima's BestGirl or MVP line.
+
+• promising :: Kashima's Promising Line.
+
+• married   :: Kashima 's Secretary Married Line.

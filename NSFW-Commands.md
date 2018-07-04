@@ -1,7 +1,5 @@
 # NSFW Commands
 
-**Ufufufu~**
-
 |Commands|Usage|
 |--------|-----|
 |`lewdneko`| This is where Kashima will show NSFW pictures of a catgirl/neko.|
@@ -11,3 +9,4 @@
 |`blowjob`| I know this is your dream after all~|
 |`lewdshima`| Ufufufufu Teitoku, this is some freebies for you~|
 |`lewdmato`| Not contented with Kashima? Here have some Yamato lewds ( ͡° ͜ʖ ͡°)|
+|`lewdgou`| Not contented with just two Kancolle Girls lewds? Here are some Kongou lewds ( ͡° ͜ʖ ͡°)|

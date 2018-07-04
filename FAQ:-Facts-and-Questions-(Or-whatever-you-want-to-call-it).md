@@ -20,7 +20,7 @@ Here is a list of questions and their answer!
 
 
 ## Why the vote-locked commands won't work even after I voted?
-> Wait for a while. Kashima fetches the voters every 6 seconds, and Shards Syncs Votes every 8 Seconds.
+> Wait for a while. It may take minutes for her to process the vote.
 
 
 

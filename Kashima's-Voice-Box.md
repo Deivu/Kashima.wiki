@@ -10,7 +10,7 @@
 ## Read Me #1
 > Command Usage, `voiceqoute <Voice Box>`. Example, `+voicequote about` where in + is prefix, about is the voicebox.
 
-> <Voice Box> that she accepts, 
+> `<Voice Box>` that she accepts, 
 
 • idle      :: Kashima's Idle Quote.
 

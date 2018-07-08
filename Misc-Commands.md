@@ -40,7 +40,7 @@ Welcome Message Options
 
 {count} will be the new user count after the member has joined ~
 
-{userw/omention} will be the username of the user that joined, but without mention
+{userw/omention} will be the username of the user that joined, but without mention ~
 
 Example : Hi {user} welcome to our {guild}, This is Kashima, gives you a warm welcome. We now have {count} thanks to {userw/omention} !
 ```

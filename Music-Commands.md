@@ -11,7 +11,7 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
 |`playmoe`| Lets Kashima stream the Internet Radio, [LISTEN.moe](https://listen.moe).|
-|`stopmoe`| Stops the [LISTEN.moe](https://listen.moe) stream, given that you are the one that invoked it. Kashima also auto-leaves if no one is in the voice channel.|
+|`stopmoe`| Stops the [LISTEN.moe](https://listen.moe) stream, given that you are the one that invoked it. Kashima also auto-leaves if no one is in the voice channel. *See Note 3*|
 |`npmoe`| Shows you the Now Playing Song of [LISTEN.moe](https://listen.moe), Depending on the radio you specified in `playmoe`.|
 
 ## Notes:

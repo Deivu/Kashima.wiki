@@ -10,5 +10,5 @@
 |`unmute`| Unmutes the user you muted with mute command.|
 
 ## Notes
->Clear/Purge commands Needs ``Manage_Messages`` permission to work and Ban/Kick Commands Needs ``Ban / Kick Members permissions`` to work.
+>Clear/Purge commands Needs ``Manage_Messages`` permission to work. Ban/Kick Commands Needs ``Ban / Kick Members permissions`` to work. While Mute and Unmute needs ``Manage_Roles`` Permissions to work.
 

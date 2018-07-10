@@ -24,7 +24,7 @@
 [[FAQ: Facts and Questions (Or whatever you want to call it)]]
 
 ### Command List:
-You can also use [prefix]help {command} for detailed info about the command.
+Mention Kashima if you don't know your Prefix. Kashima also supports Dynamic Help. ``help <command>``
 * [[Commonly Used Commands]]
 * [[Fun Commands]]
 * [[Kashima's Voice Box]]

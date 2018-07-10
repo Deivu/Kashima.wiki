@@ -31,7 +31,6 @@ Level 3 = Delete the Invite Link then Ban that User.
 >Kashima will Kick / Ban anyone that has Lower Role than her or those who don't have the permission ``Manage Messages``.
 
 ### Note 2:
-```
 Welcome Message Options
 
 {user} will be the mention of the user joined ~
@@ -45,4 +44,3 @@ Welcome Message Options
 Example : Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {userw/omention} !
 
 Output: Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` 
-```

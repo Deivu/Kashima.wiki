@@ -41,8 +41,8 @@ Welcome Message Options
 {userw/omention} will be the username of the user that joined, but without mention ~
 ```
 
-###Example
+### Example
 Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {userw/omention} !
 
-###Output
+### Output
 Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !

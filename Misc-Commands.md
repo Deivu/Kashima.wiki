@@ -14,9 +14,7 @@
 |`welcomech`| Kashima will set the Welcome Channel depending on what you want. Has the default of **#welcome** channel.|
 |`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server _(See note 2)_.|
 
-
-## Notes
-### Note 1:
+## Note 1:
 ```
 Invite Buster Levels
 
@@ -30,7 +28,8 @@ Level 3 = Delete the Invite Link then Ban that User.
 
 >Kashima will Kick / Ban anyone that has Lower Role than her or those who don't have the permission ``Manage Messages``.
 
-### Note 2:
+## Note 2:
+```
 Welcome Message Options
 
 {user} will be the mention of the user joined ~
@@ -40,7 +39,10 @@ Welcome Message Options
 {count} will be the new user count after the member has joined ~
 
 {userw/omention} will be the username of the user that joined, but without mention ~
+```
 
-Example : Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {userw/omention} !
+###Example
+Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {userw/omention} !
 
-Output: Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !
+###Output
+Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !

@@ -5,7 +5,7 @@
 |`cattext`| ヽ(=^･ω･^=)丿|
 |`owofy`| owofy youw text ^w^|
 |`fact`| Shows a random fact.|
-|`urban`| Searches the word you specified on Urban Dictionary.|
+|`romajinize`| Converts Hiragana, Katakana and Kana to Readable Romaji |
 |`why`| Shows a random Just Why question.|
 
 # Random Image Commands
@@ -48,11 +48,10 @@
 |`garbage`| Generates a Garbage Picture based on your avatar or the user you mentioned.|
 |`crush`| Generates a Picture of you and your crush based on your avatar.|
 
-# GIPHY Commands
+# GIPHY Commands (Search is in NSFW Commands)
 
 |Commands|Usage|
 |--------|-----|
-|`giphysearch`| Searches GIPHY for a random GIF that matches your Search Term.|
 |`giphytrending`| Shows you a random GIF based on what GIFs are trending on GIPHY.|
 |`fbi`| Searches GIPHY for a random FBI Raid GIF.|
 |`police`| Searches GIPHY for a random Police GIF.|

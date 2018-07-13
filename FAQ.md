@@ -40,7 +40,6 @@ ask in `#bot-support`
 Okay, enough with the FAQ. I hope you enjoyed using Kashima!
 
 
-> By: Takase the lazy co-dev of Kashima
-
+> By: Takase the lazy co-dev of Kashima  
 > Edited by: Saya the Meme-veloper
 

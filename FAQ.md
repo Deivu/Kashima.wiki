@@ -21,7 +21,7 @@ It may also say that you haven't voted even you are just using the commands earl
 Also it may take some time due to other factors I have no control of.
 
 ## Question: How can we get in touch with the devs?
-Ask in `#bot-support` 
+Ask in **#bot-support**
 
 ## I know JavaScript! Can I help out?
 Hmmm... I don't know, but if you have some clever advises why not? or Ask @Kill Me Asahi
@@ -35,7 +35,7 @@ Keep that to yourself. You are just one of the group saying Kashima is trash. We
 if you don't give us logical reasons.
 
 ## Question: How to (insert question here)?
-ask in `#bot-support`
+ask in **#bot-support**
 
 Okay, enough with the FAQ. I hope you enjoyed using Kashima!
 

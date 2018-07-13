@@ -35,7 +35,7 @@
 * [[Moderator Commands]]
 * [[Music Commands]]
 * [[NSFW Commands]]
-* [[Owner/Co Owner Commands]]
-* [[Misc Commands]]
+* [[Developer Only Commands]]
+* [[Per Server Configuration Commands]]
 
 **Have fun!**

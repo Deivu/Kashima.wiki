@@ -21,7 +21,7 @@
 
 ### Questions? Check the link below!
 
-* [[FAQ: Facts and Questions (Or whatever you want to call it)]]
+* [[FAQ]]
 
 ### Command List:
 >Mention Kashima if you don't know your Prefix.

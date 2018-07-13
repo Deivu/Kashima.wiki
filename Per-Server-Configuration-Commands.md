@@ -13,6 +13,8 @@
 |`welcomeset`| Kashima will set whether to turn the Welcome Module on/off in a server.|
 |`welcomech`| Kashima will set the Welcome Channel depending on what you want. Has the default of **#welcome** channel.|
 |`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server _(See note 2)_.|
+|`msglogset`| Kashima will set whether to turn on her Message Logger Module on/off in the server.|
+|`msglogch`| Kashima will set the Message Logger Channel depending on what you want.|
 
 ## Note 1:
 ```

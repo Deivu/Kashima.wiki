@@ -7,6 +7,7 @@
 |`fact`| Shows a random fact.|
 |`romajinize`| Converts Hiragana, Katakana and Kana to Readable Romaji |
 |`why`| Shows a random Just Why question.|
+|`snipe`| Grabs a random message from the Channel where you used this command.|
 
 # Random Image Commands
 

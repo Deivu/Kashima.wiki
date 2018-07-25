@@ -10,6 +10,8 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
 |`pause`| Pauses the Playback of the Music Player.|
 |`resume`| Resumes the Playback of the Music Player.|
+|`repeat`| Repeats the Playback of the Now Playing in the Music Player.|
+|`unrepeat`| Removes the Repeated Playback of the Now Playing in the Music Player.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
 |`playmoe`| Lets Kashima stream the Internet Radio, [LISTEN.moe](https://listen.moe).|

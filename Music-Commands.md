@@ -8,6 +8,8 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1*|
 |`skip`| Skips the current song and plays the next in queue. *See Note 2*|
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
+|`voteskip`| Lets the users to vote, then skip the Current Song if they are in favor of skipping it.|
+|`votestop`| Lets the users to vote, then stop the Music Player if they are in favor of stopping it.|
 |`pause`| Pauses the Playback of the Music Player.|
 |`resume`| Resumes the Playback of the Music Player.|
 |`repeat`| Repeats the Playback of the Now Playing in the Music Player.|

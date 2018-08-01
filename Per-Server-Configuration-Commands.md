@@ -49,5 +49,5 @@ Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welco
 ### Output
 Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !
 
-### Note 3:
+## Note 3:
 Kashima automatically ignores bot messages on Message Logging.

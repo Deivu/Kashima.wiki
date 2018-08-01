@@ -31,7 +31,7 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 ### Note 2
 >Kashima's Music is Revamped. You can only skip the songs you added and the Admins with Permission `Manage_Messages` can skip all the songs while the stop is limited to admins only, that also has the Permission `Manage_Messages`.
 
->Kashima will leave automatically after 60 secs of inactivity in the the voice channel.
+>Kashima will leave automatically after 60 secs of inactivity in the voice channel.
 
 ### Note 3
 >The Shuffle Privilege is given to the one that requested the Now Playing Song on the Queue. But admins with permission `Manage_Messages` can shuffle the songs.

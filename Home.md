@@ -30,6 +30,3 @@
 * [[Game Commands]]
 * [[NSFW Commands]]
 * [[Developer Only Commands]]
-
-
-**Have fun!**

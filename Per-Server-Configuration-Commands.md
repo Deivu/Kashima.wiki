@@ -16,7 +16,7 @@
 |`msglogset`| Kashima will set whether to turn on her Message Logger Module on/off in the server.|
 |`msglogch`| Kashima will set the Message Logger Channel depending on what channel you want. _(See note 3)_|
 
-# Notes
+# Notes:
 
 ## Note 1:
 ```

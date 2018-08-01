@@ -1,22 +1,15 @@
-## "Teitoku! thanks for adding me. Kashima, checking in! Ufufu"
-
-* Made with Javascript, dedication and love!
-* Ship-Girl character From Kancolle!
-
 ### Features:
 * 24/7 Guaranteed uptime (Except maintenance).
 * Has a personality. 
+* High Quality, Feature Rich Music Player.
+* LISTEN.moe Radio Support Included.
 * Kashima's original Voice Box.
-* Configurable prefix. 
-* Configurable welcome messages. 
-* LISTEN.moe Capabilty.
-* Enhanced music player to meet your needs. 
-* Lots of fun commands for you to enjoy. 
-* Invite Buster™.
-* Moderator features. 
-* Mod-logging.
-* AFK notifications.
-* osu! Standard and Mania commands to check your stats. 
+* osu! Integration.
+* Per Server Settings (Invite Buster™, Welcome Messages, Prefix, etc).
+* Manual Moderation / Auto Moderation Commands.
+* Support of Mod-Log for Moderation.
+* Lots of Fun Commmands.
+* AFK Notifications.
 * Not Safe For Work (NSFW) commands.
 
 ### Questions? Check the link below!
@@ -30,12 +23,13 @@
 
 * [[Commonly Used Commands]]
 * [[Fun Commands]]
-* [[Kashima's Voice Box]]
-* [[Game Commands]]
-* [[Moderator Commands]]
 * [[Music Commands]]
+* [[Kashima's Voice Box]]
+* [[Moderator Commands]]
+* [[Per Server Configuration Commands]]
+* [[Game Commands]]
 * [[NSFW Commands]]
 * [[Developer Only Commands]]
-* [[Per Server Configuration Commands]]
+
 
 **Have fun!**

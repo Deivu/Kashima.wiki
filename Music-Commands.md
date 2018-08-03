@@ -5,6 +5,9 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |Commands|Usage|
 |--------|-----|
 |`join`| The starting point of Kashima's Player, makes her join the voice channel where you are in.|
+
+## Music Player
+|Commands|Usage|
 |`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1*|
 |`skip`| Skips the current song and plays the next in queue. *See Note 2*|
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
@@ -16,6 +19,9 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`unrepeat`| Removes the Repeated Playback of the Now Playing in the Music Player.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
+
+## LISTEN.moe Radio
+|Commands|Usage|
 |`playmoe`| Lets Kashima stream the Internet Radio, [LISTEN.moe](https://listen.moe).|
 |`stopmoe`| Stops the [LISTEN.moe](https://listen.moe) stream, given that you are the one that invoked it. Kashima also auto-leaves if no one is in the voice channel. *See Note 3*|
 |`npmoe`| Shows you the Now Playing Song of [LISTEN.moe](https://listen.moe), Depending on the radio you specified in `playmoe`.|

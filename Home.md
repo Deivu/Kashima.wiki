@@ -12,7 +12,7 @@
 * AFK Notifications.
 * Not Safe For Work (NSFW) commands.
 
-# TO BE UPDATED TO REFLECT THE NEW CHANGES.
+## TO BE UPDATED TO REFLECT THE NEW CHANGES.
 
 ### Questions? Check the link below!
 

@@ -13,6 +13,7 @@
 
 |Commands|Usage|
 |--------|-----|
+|`safebooru`| Searches the SafeBooru and returns a random image that matches / has the tag you specified.|
 |`neko`| Shows you a random anime neko.|
 |`waifuinsult`| Shows you a random waifu picture insult.|
 |`delet`| Shows you a delete this message meme.|

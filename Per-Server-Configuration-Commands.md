@@ -15,10 +15,10 @@
 |`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server _(See note 2)_.|
 |`msglogset`| Kashima will set whether to turn on her Message Logger Module on/off in the server.|
 |`msglogch`| Kashima will set the Message Logger Channel depending on what channel you want. _(See note 3)_|
-|`musicbind`| Kashima will bind her Music Player on the Channel you Mentioned, so it will be only used there. Reset will remove the Bind. _(See note 4)_|
-|`musicset`| Kashima will set the Music Player mode, where in off is free for all Music Player, on will restrict & check the User is he/she has Manage Messages Permssions to use the DJ Functions of the Music or a Role Mention to specify what role you want as the DJ ROLE _(See note 4)_|
-|`musicvoteset`| Kashima will set the Music Player's Minimum Votes on Vote Skip & Stop of the Music Player. _(See note 4)_|
-|`lewdset`| Kashima will set the Lewd Commands to, on to enable it to any NSFW marked channel, off to disable all the Lewd Commands whether it is a NSFW Channel, or a Channel Mention to lock the Lewd Commands to a certain NSFW Channel. _(See note 4)_|
+|`musicbind`| Kashima will bind her Music Player on a Channel. _(See note 4)_|
+|`musicset`| Kashima will set the Music Player mode on your Server, More info on Notes. _(See note 4)_|
+|`musicvoteset`| Kashima will set the Music Player's Minimum Votes on your Server. _(See note 4)_|
+|`lewdset`| Kashima will set the Lewd Commands Settings on your server, More info on Notes. _(See note 4)_|
 
 # Notes:
 

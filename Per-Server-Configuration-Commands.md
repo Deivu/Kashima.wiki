@@ -60,6 +60,9 @@ Kashima automatically ignores bot messages on Message Logging.
 
 ## Note 4:
 ``musicbind <channelmention or reset>`` Mention the channel where you want her to bind the music. Reset will remove the bind.
+
 ``musicset <on|off|@RoleMention>`` On will recognize those who have Manage Messages Permission as Admin. Role Mention will set the DJ role to a role. Off is Unrestricted Usage.
+
 ``musicvoteset <1 - 10>`` Specifies the Minimum votes for Vote skip and stop commands.
+
 ``lewdset <on|off|channelmention>`` Specifies the lewd commands availability. Off will disable it, On will enable it to any NSFW Channel, Channel Mention will bind it on a single channel.

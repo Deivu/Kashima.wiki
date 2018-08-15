@@ -40,17 +40,17 @@ Level 3 = Delete the Invite Link then Ban that User.
 ```
 Welcome Message Options
 
-{user} will be the mention of the user joined ~
+{@user} will be the mention of the user joined ~
 
 {guild} will be your Discord's Server name ~
 
 {count} will be the new user count after the member has joined ~
 
-{userw/omention} will be the username of the user that joined, but without mention ~
+{user} will be the username of the user that joined, but without mention ~
 ```
 
 ### Example
-Hi {user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {userw/omention} !
+Hi {@user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welcome. We now have {count} Members thanks to {user} !
 
 ### Output
 Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !

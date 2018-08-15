@@ -1,5 +1,8 @@
 # NSFW Commands
 
+### Tip:
+> You can Disable the Lewd NSFW Commands, or bind them in a single Channel. Look at the Per Server Configuration Commands.
+
 |Commands|Usage|
 |--------|-----|
 |`urban`| Searches the word you specified on Urban Dictionary.|

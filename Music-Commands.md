@@ -9,9 +9,9 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 ## Music Player
 |Commands|Usage|
 |--------|-----|
-|`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1*|
-|`skip`| Skips the current song and plays the next in queue. *See Note 2*|
-|`stop`| Stops the music and removes all the songs from queue. *See Note 2*|
+|`play`| Plays a particular YouTube link to your Discord voice channel. Playlists and Search are supported. *See Note 1* & *Note 5*|
+|`skip`| Skips the current song and plays the next in queue. *See Note 2* & *Note 4*|
+|`stop`| Stops the music and removes all the songs from queue. *See Note 2* & *Note 4*|
 |`voteskip`| Lets the users to vote, then skip the Current Song if they are in favor of skipping it.|
 |`votestop`| Lets the users to vote, then stop the Music Player if they are in favor of stopping it.|
 |`pause`| Pauses the Playback of the Music Player.|
@@ -19,7 +19,7 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`repeat`| Repeats the Playback of the Now Playing in the Music Player.|
 |`unrepeat`| Removes the Repeated Playback of the Now Playing in the Music Player.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
-|`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3*|
+|`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *Note 4*|
 
 ## LISTEN.moe Radio
 |Commands|Usage|
@@ -43,3 +43,9 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 
 ### Note 3
 >The Shuffle Privilege is given to the one that requested the Now Playing Song on the Queue. But admins with permission `Manage_Messages` can shuffle the songs.
+
+### Note 4
+>If DJ Role is enabled, Kashima will ignore Note # 2 and Note # 3 even they have `Manage_Messages`. `More info in Per Server Configuration Commands`
+
+### Note 5
+>If binded to a channel, Kashima will never use the Music Player Outside of it. `More info in Per Server Configuration Commands`

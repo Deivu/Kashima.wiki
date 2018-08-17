@@ -13,10 +13,10 @@
 * Not Safe For Work (NSFW) commands.
 
 ### Questions? Check the link below!
-
 * [[FAQ]]
-
 ### Command List:
+> Note: Kashima needs Send Messages, Embed Links and Attach Files Permissions to work.
+
 >Mention Kashima if you don't know your Prefix.
 
 >Kashima also supports Dynamic Help. ``help <command>``

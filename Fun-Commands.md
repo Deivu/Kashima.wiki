@@ -70,6 +70,7 @@
 |`cry`| Shows you a random Crying Picture~|
 |`agreed`| Shows you a random Agreed Picture~|
 |`smile`| Shows you a random Smile Picture~|
+|`wag`| Pet me more Onii-Sama, cough cough... I mean shows you a random wag picture. |
 |`greet`| Shows you a random Greet Picture~|
 |`stares`| Shows you a random Stare Picture~|
 |`blush`|Shows you a random Blush Picture~|

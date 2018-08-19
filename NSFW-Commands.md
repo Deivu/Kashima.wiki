@@ -17,6 +17,5 @@
 |`lewdgou`| Not contented with just two Kancolle Girls lewds? Here are some Kongou lewds ( ͡° ͜ʖ ͡°)
 |`konachan`| Searches then returns a random picture from Konachan based on the tag you specified.|
 |`konachannet`| Searches then returns a random picture from Konachan.net based on the tag you specified.|
-|`lolibooru`| Searches then returns a random picture from Lolibooru based on the tag you want. Also do not worry Teitoku, the cops are on their way !|
 |`danbooru`| Searches then returns a random picture from Danbooru based on the tag you specified.|
 |`yandere`| Searches then returns a random picture from Yande.re based on the tag you specified.|

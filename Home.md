@@ -15,7 +15,7 @@
 ### Questions? Check the link below!
 * [[FAQ]]
 ### Command List:
-> Note: Kashima needs Send Messages, Embed Links and Attach Files Permissions to work.
+> Note: Kashima needs `Send Messages`, `Embed Links` and `Attach Files` Permissions to work.
 
 >Mention Kashima if you don't know your Prefix.
 

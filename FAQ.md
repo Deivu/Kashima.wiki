@@ -1,5 +1,5 @@
 # FAQ
-Here is a list of questions and their answer!
+Here is a list of questions and their answers!
 
 ## Question: Why is this bot called Kashima? Who is Kashima? Kancolle? I've never heard of it...
 Try [this](https://en.wikipedia.org/wiki/Kantai_Collection) or [this](http://kancolle.wikia.com/wiki/Kashima).
@@ -16,7 +16,7 @@ Hmm why don't you invite her to your server, do "<prefix>help" and see what can 
 `<old prefix>prefixset <new prefix>`. Remember that.
 
 ## Question: Why the vote-locked commands won't work even after I voted?
-Wait for a while. Kashima fetches the voters every 10 seconds, and Shards syncs votes 5 Seconds after the fetch.
+Wait for a while. Kashima fetches the voters every 10 seconds, and Shards syncs votes 5 seconds after the fetch.
 It may also say that you haven't voted even you are just using the commands earlier. This happens when Shards sync with each other.
 Also it may take some time due to other factors I have no control of.
 
@@ -24,7 +24,7 @@ Also it may take some time due to other factors I have no control of.
 Ask in **#bot-support**
 
 ## I know JavaScript! Can I help out?
-Hmmm... I don't know, but if you have some clever advises why not? or Ask @Kill Me Asahi
+Hmmm... I don't know, but if you have some clever advises why not? or Ask @Saya
 
 ## Question: Why don't Kashima have a website already like (insert famous bot here)!!!!!!?
 Nononono chill down and listen. Altough me and Saya(Kashima's dev) knows JavaScript, but when it comes to HTML and CSS, 

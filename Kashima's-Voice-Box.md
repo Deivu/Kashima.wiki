@@ -8,7 +8,7 @@
 > Kashima won't play these Voice Box Commands when someone is using her music player.
 
 ## Read Me #1
-> Command Usage, `voiceqoute <Voice Box>`. Example, `+voicequote about` where in + is prefix, about is the voicebox.
+> Command Usage, `voiceqoute <Voice Box>`. Example, `+voicequote about` where in `+` is prefix, about is the voicebox.
 
 > `<Voice Box>` that she accepts, 
 

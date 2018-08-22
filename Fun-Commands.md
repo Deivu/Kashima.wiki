@@ -5,7 +5,7 @@
 |`cattext`| ヽ(=^･ω･^=)丿|
 |`owofy`| owofy youw text ^w^|
 |`fact`| Shows a random fact.|
-|`romajinize`| Converts Hiragana, Katakana and Kana to Readable Romaji |
+|`romajinize`| Converts Hiragana, Katakana and Kana to readable Romaji |
 |`why`| Shows a random Just Why question.|
 |`snipe`| Grabs a random message from the Channel where you used this command.|
 
@@ -20,14 +20,14 @@
 |`nou`| Shows you a random insult.|
 |`yuupoi`| Shows you a random Yuudachi picture / GIF from Kancolle.|
 |`dorifto`| Shows you a random Initial D Dorifto / Reference.|
-|`shindeiru`| Shows you a random Wasted Meme.|
+|`shindeiru`| Shows you a random Wasted meme.|
 |`discordmeme`| Shows you a random Discord meme.|
-|`omaewa`| Shows you the Omae wa ou shindeiru Meme from Fist of The North Star.|
+|`omaewa`| Shows you the Omae Wa Mou Shindeiru meme from Fist of The North Star.|
 |`deredere`| Shows you a random deredere picture. Derederes are usually kind, cheerful, and energetic especially when they fall in love. they are the most normal archetype in Saya's Opinion.|
-|`moarneko`| Shows you a random Kemonomimi Picture~|
-|`rem`| Shows you a random Rem Picture~|
-|`megumin`| Shows you a random Megumin Picture~|
-|`trap`| **Smile, sweet, sister, sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
+|`moarneko`| Shows you a random Kemonomimi picture~|
+|`rem`| Shows you a random Rem picture~|
+|`megumin`| Shows you a random Megumin picture~|
+|`trap`| **Smile, Sweet, Sister, Sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
 |`realcat`| Who said we only have Nekopara installed!?|
 |`realdog`| You know what this command is for, do you?|
 
@@ -37,16 +37,16 @@
 |--------|-----|
 |`lolicard`| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
 |`trashify`| Trashify the mentioned user!| 
-|`mcachievement`| Generates a custom Achievement Get Minecraft picture with the *text* as it's content.|
+|`mcachievement`| Generates a custom Achievement Get Minecraft picture.|
 |`belike`| Generates a random Be like Bill meme, changing the name on whatever you like.|
-|`stepped`| Generates a stepped picture based on the avatar of the user you mentioned.|
+|`stepped`| Generates a Stepped picture based on the avatar of the user you mentioned.|
 |`facepalm`| Generate a facepalm picture. Can work with or without mention, defaults on your avatar if there is no mention.|
 |`blame`| Blames the user you mentioned.|
 |`pls`| Ask nicely with the user you mentioned with pls.|
 |`triggered`| Generates a Triggered picture based on your avatar or the user you mentioned.|
 |`wanted`| Generates a Wanted picture based on your avatar or the user you mentioned.|
-|`karen`| Generates a What Karen has picture based on your avatar or the user you mentioned.|
-|`challenge`| Generates a new challnger arrived picture based on your avatar or the user you mentioned.|
+|`karen`| Generates a What Karen Has picture based on your avatar or the user you mentioned.|
+|`challenge`| Generates a new Challnger Arrived picture based on your avatar or the user you mentioned.|
 |`garbage`| Generates a Garbage Picture based on your avatar or the user you mentioned.|
 |`crush`| Generates a Picture of you and your crush based on your avatar.|
 
@@ -74,7 +74,7 @@
 |`greet`| Shows you a random Greet Picture~|
 |`stares`| Shows you a random Stare Picture~|
 |`blush`|Shows you a random Blush Picture~|
-|`dab`| Shows you a random dab eyyy Picture~|
+|`dab`| Shows you a random Dab Eyyy Picture~|
 |`think`| Shows you a random thinking picture~|
 |`pout`| Shows you a random pout picture~|
 |`shrug`| Shows you a random shrug picture~|

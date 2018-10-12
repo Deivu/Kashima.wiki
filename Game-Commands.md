@@ -1,8 +1,8 @@
 # Game Commands
-These commands are mostly for [osu!](https://osu.ppy.sh/home).
 
 |Commands|Usage|
 |--------|-----|
+|`azurlane`| Shows a certain ship-girl stats from Azur Lane.|
 |`osu`| Shows you your stats on osu! Standard.|
 |`osutop`| Shows you your top play on osu! Standard.|
 |`osumania`| Shows you your stats on osu! Mania.|

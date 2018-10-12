@@ -1,4 +1,5 @@
 # Voice Box Commands
+Disabled until further notice.
 
 |Command|Usage|
 |-------|-----|

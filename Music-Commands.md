@@ -31,9 +31,6 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 ## Notes:
 ### Note 1
 >Youtube Links, Mobile Youtube Links are supported and can be added to Queue.
-
->For playlist make sure the link format is something like `https://www.youtube.com/playlist?list="playlist id is here"`.
-
 >For search, just use `play searchterm`.
 
 ### Note 2

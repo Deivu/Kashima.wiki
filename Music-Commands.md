@@ -18,6 +18,8 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`resume`| Resumes the Playback of the Music Player.|
 |`repeat`| Repeats the Playback of the Now Playing in the Music Player.|
 |`unrepeat`| Removes the Repeated Playback of the Now Playing in the Music Player.|
+|`bassboost`| Used to boost the Bass of Kashima's Player (Only Works for Music Player for Now).|
+|`playing`| Shows more details about the Current Song Playing.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *Note 4*|
 

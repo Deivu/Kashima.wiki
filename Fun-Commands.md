@@ -13,28 +13,27 @@
 
 |Commands|Usage|
 |--------|-----|
-|`neko`| Shows you a random anime neko.|
-|`waifuinsult`| Shows you a random waifu picture insult.|
-|`delet`| Shows you a delete this message meme.|
-|`nou`| Shows you a random insult.|
-|`yuupoi`| Shows you a random Yuudachi picture / GIF from Kancolle.|
-|`dorifto`| Shows you a random Initial D Dorifto / Reference.|
-|`shindeiru`| Shows you a random Wasted meme.|
-|`discordmeme`| Shows you a random Discord meme.|
-|`omaewa`| Shows you the Omae Wa Mou Shindeiru meme from Fist of The North Star.|
-|`deredere`| Shows you a random deredere picture. Derederes are usually kind, cheerful, and energetic especially when they fall in love. they are the most normal archetype in Saya's Opinion.|
-|`moarneko`| Shows you a random Kemonomimi picture~|
-|`rem`| Shows you a random Rem picture~|
-|`megumin`| Shows you a random Megumin picture~|
+|`neko`| Everybody likes Neko. Do you hate Nekos? If you do, Pathetic *Kashima Looks Down on you*|
+|`waifuinsult`| Your waifu is nothing more than a trash. *grins*|
+|`delet`| Delet this bad pun message k thx.|
+|`nou`| Deflect them with the mighty NO U.|
+|`poi`| Poi? Poi Des? Yuudachi Poi Nandesuka??|
+|`dorifto`| RUNNING IN THE 90's (Eurobeat Intensifies)|
+|`dead`| Wasteeeeeeeeed, You memed too much.|
+|`discordmeme`| Who Says Discord cannot have memes on its own!?|
+|`nani`| Shows you the Omae wa mou shindeiru meme from Fist of The North Star.|
+|`deredere`| DereDere's are cute, shows you a random picture of a DereDere Character in Anime.|
+|`moarneko`| A lot more nekos if you are not satisfied with `neko`|
+|`rem`| Rem, Your best girl is now on Discord. (If She is your best girl).|
+|`megumin`| EXPLUUUUUUUUUSION, Your Typical Megumi from Konosuba, Now In Discord.|
 |`trap`| **Smile, Sweet, Sister, Sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
 |`realcat`| Who said we only have Nekopara installed!?|
-|`realdog`| You know what this command is for, do you?|
+|`realdog`| Gives you a Random Dog Picture. Who said that we only have Nekos?|
 
 # Image Generation Commands
 
 |Commands|Usage|
 |--------|-----|
-|`lolicard`| Let Kashima certifies the mentioned user as a lolicon so you can call the FBI.|
 |`trashify`| Trashify the mentioned user!| 
 |`mcachievement`| Generates a custom Achievement Get Minecraft picture.|
 |`belike`| Generates a random Be like Bill meme, changing the name on whatever you like.|
@@ -63,21 +62,21 @@
 |--------|-----|
 |`afk`| Kashima will set you AFK, Given the AFK module is enabled on the server. Kashima will send the message when the you are mentioned.|
 |`ask`| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
-|`thatslewd`| Shows you a random That's Lewd Picture~|
-|`haha`| Shows you a random Teehee Picture~|
-|`dance`| Shows you a random Dancing Picture~|
-|`cry`| Shows you a random Crying Picture~|
-|`agreed`| Shows you a random Agreed Picture~|
-|`smile`| Shows you a random Smile Picture~|
+|`toolewd`| You saw something that is too lewd for you? Show them that its too lewd with this commmand.|
+|`haha`| Show the people that you are actually laughing in some fancy manner I guess.|
+|`dance`| You want to dance in Discord Chat? No Problems, I got you covered, just use this command.|
+|`cry`| Someone Bulli you? Show them that you are hurt with this command ;-;|
+|`agreed`| Someone you agree with? Show them your approval with this command.|
+|`smile`| A smile a day, keeps the sadness away, Smile and help someone with your Smile.|
 |`wag`| Pet me more Onii-Sama, cough cough... I mean shows you a random wag picture. |
-|`greet`| Shows you a random Greet Picture~|
-|`stares`| Shows you a random Stare Picture~|
-|`blush`|Shows you a random Blush Picture~|
-|`dab`| Shows you a random Dab Eyyy Picture~|
-|`think`| Shows you a random thinking picture~|
-|`pout`| Shows you a random pout picture~|
-|`shrug`| Shows you a random shrug picture~|
-|`sleepy`| Shows you a random character that is sleepy~|
+|`greet`| It would be rude if we dont greet people do we? Lets show our Hospitality and Greet them.|
+|`stares`| Everyone loves to stare at Lewds, I mean If you saw something that is worth staring for, use this to show it.|
+|`blush`| Awwww, that's cheesy, But this is Discord, how can you show your feelings? I got you covered again, use this to your heart's content.|
+|`dab`| EYYYYY, DAB ON YOU BRO.|
+|`think`| You want to show people that bothering you that you are thinking about something? Use this and make them realize you are thinking about something.|
+|`pout`| Nothing beats an cute pout. Pout your way when you are pissed with this command.|
+|`shrug`| Shrugs, well you know Shrugs. Someone did a bad Pun? Shrug them all the way.|
+|`sleepy`| You Bulli, I am already sleepy, don't disturb me -o-|
 |`hug`| Hugs the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
 |`kiss`| Kiss the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
 |`poke`| Pokes the mentioned user (Defaults to Kashima if you did not mention anyone)|

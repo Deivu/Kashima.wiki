@@ -2,10 +2,6 @@
 
 Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 
-|Commands|Usage|
-|--------|-----|
-|`join`| The starting point of Kashima's Player, makes her join the voice channel where you are in.|
-
 ## Music Player
 |Commands|Usage|
 |--------|-----|

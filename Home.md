@@ -13,6 +13,8 @@
 
 [✓] Azur Lane Integration.
 
+[✓] Kancolle Integration.
+
 [✓] Lots of Weaboo Love in it.
 
 [✓] LISTEN.moe Radio Support.

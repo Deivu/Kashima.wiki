@@ -23,7 +23,7 @@
 |`discordmeme`| Who Says Discord cannot have memes on its own!?|
 |`nani`| Shows you the Omae wa mou shindeiru meme from Fist of The North Star.|
 |`deredere`| DereDere's are cute, shows you a random picture of a DereDere Character in Anime.|
-|`moarneko`| A lot more nekos if you are not satisfied with `neko`|
+|`kemonomimi`| A lot more nekos if you are not satisfied with `neko`|
 |`rem`| Rem, Your best girl is now on Discord. (If She is your best girl).|
 |`megumin`| EXPLUUUUUUUUUSION, Your Typical Megumi from Konosuba, Now In Discord.|
 |`trap`| **Smile, Sweet, Sister, Sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
@@ -54,7 +54,6 @@
 |--------|-----|
 |`giphytrending`| Shows you a random GIF based on what GIFs are trending on GIPHY.|
 |`fbi`| Searches GIPHY for a random FBI Raid GIF.|
-|`police`| Searches GIPHY for a random Police GIF.|
 
 # Interaction Commands
 
@@ -63,7 +62,7 @@
 |`afk`| Kashima will set you AFK, Given the AFK module is enabled on the server. Kashima will send the message when the you are mentioned.|
 |`ask`| Pretty much like 8ball stuff. Ask something and Kashima can answer yes, maybe or no depending on her mood.|
 |`toolewd`| You saw something that is too lewd for you? Show them that its too lewd with this commmand.|
-|`haha`| Show the people that you are actually laughing in some fancy manner I guess.|
+|`laugh`| Show the people that you are actually laughing in some fancy manner I guess.|
 |`dance`| You want to dance in Discord Chat? No Problems, I got you covered, just use this command.|
 |`cry`| Someone Bulli you? Show them that you are hurt with this command ;-;|
 |`agreed`| Someone you agree with? Show them your approval with this command.|

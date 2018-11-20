@@ -23,8 +23,6 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |Commands|Usage|
 |--------|-----|
 |`playmoe`| Lets Kashima stream the Internet Radio, [LISTEN.moe](https://listen.moe).|
-|`stopmoe`| Stops the [LISTEN.moe](https://listen.moe) stream, given that you are the one that invoked it. Kashima also auto-leaves if no one is in the voice channel. *See Note 3*|
-|`npmoe`| Shows you the Now Playing Song of [LISTEN.moe](https://listen.moe), Depending on the radio you specified in `playmoe`.|
 
 ## Notes:
 ### Note 1

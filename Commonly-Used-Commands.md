@@ -11,3 +11,4 @@ These are the commands that are commonly used. They doesn't require any special 
 `vote`| Shows a link to vote for Kashima.|
 `invite`| Shows invite links for Kashima, so you can use her on your other servers.|
 `donate`| Shows Donation links where in you can Support Kashima.|
+`userinfo`| Shows info about an user.|

@@ -2,9 +2,9 @@
 
 |Commands|Usage|
 |--------|-----|
-|`azurlane`| Shows a certain ship-girl stats from Azur Lane.|
-|`kancolle` | Shows a certain ship-girl stats from Kancolle.|
-|`osu`| Shows you your stats on osu!.  *See Note 1*|
+|`azurlane`| Shows a certain shipgirl stats from Azur Lane.|
+|`kancolle` | Shows a certain shipgirl stats from Kancolle.|
+|`osu`| Shows you your stats on osu!  *See Note 1*|
 
 
 ## Notes

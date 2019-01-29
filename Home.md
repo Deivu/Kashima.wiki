@@ -5,15 +5,9 @@
 
 [✓] 24/7 Online.
 
-[✓] Feature-rich.
-
 [✓] Easy to Use.
 
-[✓] Osu Stats Searcher.
-
-[✓] Azur Lane Integration.
-
-[✓] Kancolle Integration.
+[✓] Quality Osu Stats Searcher.
 
 [✓] Lots of Weaboo Love in it.
 
@@ -21,9 +15,11 @@
 
 [✓] Per-Server Custom Settings.
 
-[✓] Feature Rich, High Quality Music Player.
+[✓] Azur Lane and Kancolle Ship-Girl Searcher Integration.
 
-[✓] Created by a Dedicated Weaboo Developer. 
+[✓] Feature Rich, Powerful, High Quality Music Player.
+
+[✓] Created and Maintained by the Owner Himself. 
 
 
 [![forthebadge](https://forthebadge.com/images/badges/built-by-developers.svg)](https://forthebadge.com)

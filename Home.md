@@ -3,27 +3,24 @@
 [![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com)
 [![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)](https://forthebadge.com)
 
-[✓] 24/7 Online.
 
-[✓] Feature-rich.
+[✓] 24/7 Online.
 
 [✓] Easy to Use.
 
-[✓] Osu Stats Searcher.
+[✓] Starboard Supported.
 
-[✓] Azur Lane Integration.
+[✓] Osu stats, AzurLane and Kancolle commands.
 
-[✓] Kancolle Integration.
+[✓] Moderation and Logging system.
 
-[✓] Lots of Weaboo Love in it.
+[✓] High Quality Music Player.
 
-[✓] LISTEN.moe Radio Support.
+[✓] LISTEN.moe Player Support.
 
-[✓] Per-Server Custom Settings.
+[✓] Configurable Settings.
 
-[✓] Feature Rich, High Quality Music Player.
-
-[✓] Created by a Dedicated Weaboo Developer. 
+[✓] Created by a Weaboo Developer. 
 
 
 [![forthebadge](https://forthebadge.com/images/badges/built-by-developers.svg)](https://forthebadge.com)
@@ -34,9 +31,7 @@
 ### Command List:
 > Note: Kashima needs `Send Messages`, `Embed Links` and `Attach Files` Permissions to work.
 
->Mention Kashima if you don't know your Prefix.
-
->Kashima also supports Dynamic Help. ``help <command>``
+> For Better Experience, here is her Invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
 
 * [[Commonly Used Commands]]
 * [[Fun Commands]]

@@ -34,9 +34,7 @@
 ### Command List:
 > Note: Kashima needs `Send Messages`, `Embed Links` and `Attach Files` Permissions to work.
 
->Mention Kashima if you don't know your Prefix.
-
->Kashima also supports Dynamic Help. ``help <command>``
+> For Better Experience, here is her Invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
 
 * [[Commonly Used Commands]]
 * [[Fun Commands]]

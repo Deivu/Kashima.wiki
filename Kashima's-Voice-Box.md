@@ -1,5 +1,4 @@
 # Voice Box Commands
-Disabled until further notice.
 
 |Command|Usage|
 |-------|-----|
@@ -13,18 +12,13 @@ Disabled until further notice.
 
 > `<Voice Box>` that she accepts, 
 
-• idle      :: Kashima's Idle Quote.
-
-• about     :: Kashima's Whereabouts.
-
-• shipname  :: Kashima's Ship-name.
-
-• thankyou  :: Kashima's Thank You. 
-
-• greet     :: Kashima's Welcome.
-
-• bestgirl  :: Kashima's BestGirl or MVP line.
-
-• promising :: Kashima's Promising Line.
-
-• married   :: Kashima 's Secretary Married Line.
+|Name | Description|
+|-----|------------|
+|`idle`|Kashima's Idle Quote.|
+|`about`|Kashima's Whereabouts.|
+|`shipname`|Kashima's name.|
+|`thankyou`|Kashima's Thank You. |
+|`greet`|Kashima's Welcome.|
+|`bestgirl`|Kashima's MVP line.|
+|`promising`|Kashima's Promising Line.|
+|`married`|Kashima 's Secretary Married Line.|

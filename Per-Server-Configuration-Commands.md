@@ -1,4 +1,5 @@
-# Misc Commands
+Misc Commands
+
 >Note: These commands need `Manage_Server` permission to work.
 
 ## Commands
@@ -6,17 +7,18 @@
 |--------|-----|
 |`prefixset`| Kashima will change the prefix according on what you want.|
 |`afkset`| Kashima will set whether the AFK Module will be on/off in a server.|
-|`invitebuster`| Kashima will set whether the Invite Buster Module will be on/off in a server.|
-|`invitebusterlv`| Kashima will set the Level of the Invite Buster Module (Level 1 - 3) _(See note 1)_.|
-|`modlogset`| Kashima will set whether to turn the Mod-Log Module on/off in the server.|
-|`modlogch`| Kashima will set the mod-log channel depending on what channel you want.|
-|`welcomeset`| Kashima will set whether to turn the Welcome Module on/off in a server.|
-|`welcomech`| Kashima will set the Welcome Channel depending on what channel you want.|
-|`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server _(See note 2)_.|
-|`msglogset`| Kashima will set whether to turn on her Message Logger Module on/off in the server.|
-|`msglogch`| Kashima will set the Message Logger Channel depending on what channel you want. _(See note 3)_|
+|`invitebusterset`| Turns off or Modify the level of the Invite Buster. |
+|`privatelogset`| Sends kick or ban related logs on the specified channel. |
+|`publiclogset`| Allows you to turn off or configure the channel for Mod-Logs. |
+|`welcomeset`| Allows you to turn off or configure the channel for Welcome Messages. |
+|`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server . Either a String or Embed_(See note 2)_. |
+|`msglogset`| Allows you to turn off or configure the channel for Message Logs. |
+|`memberlogset`| Sends member related logs (New Member, Member Left, Nickname Change and Role add / remove) to the specified channel. |
+|`misclogset`| Sends user related logs (Username Change, Discrim Change and Profile Picture Change) to the specified channel. |
+|`starboard`| Sets the settings for your Starboard setup. _(See note 5)_ |
+|`suggest`| Not yet available. Please do not use this command. |
 |`musicbind`| Kashima will bind her Music Player on a Channel. _(See note 4)_|
-|`musicset`| Kashima will set the Music Player mode on your Server, More info on Notes. _(See note 4)_|
+|`musicdj`| Kashima will set the Music Player mode on your Server, More info on Notes. _(See note 4)_|
 |`musicvoteset`| Kashima will set the Music Player's Minimum Votes on your Server. _(See note 4)_|
 |`lewdset`| Kashima will set the Lewd Commands Settings on your server, More info on Notes. _(See note 4)_|
 
@@ -55,7 +57,22 @@ Hi {@user} welcome to our Guild, {guild}, This is Kashima, gives you a warm welc
 ### Output
 Hi ``@Saya`` welcome to our Guild, ``FleetGirls Collection``. This is Kashima, gives you a warm welcome. We now have ``500`` Members thanks to ``Saya#0113`` !
 
+> Important: 
+>
+> With the newest update, you need to specify whether you want the welcome message as a simple text message or an embed. Either `string` or `embed` must be put before the welcome message, or else it simply won't work.
+
+##### Some real life examples:
+
+* **Embed:** 
+
+  ![embed](https://raw.githubusercontent.com/Deivu/Kashima/master/res/embed.png)
+
+* **String:**
+
+  ![string](https://raw.githubusercontent.com/Deivu/Kashima/master/res/string.png)
+
 ## Note 3:
+
 Kashima automatically ignores bot messages on Message Logging.
 
 ## Note 4:
@@ -66,3 +83,7 @@ Kashima automatically ignores bot messages on Message Logging.
 ``musicvoteset <1 - 10>`` Specifies the Minimum votes for Vote skip and stop commands.
 
 ``lewdset <on|off|channelmention>`` Specifies the lewd commands availability. Off will disable it, On will enable it to any NSFW Channel, Channel Mention will bind it on a single channel.
+
+`starboard <set [Channel name / mention]> | <starcount [Number]>` Specifies the channel for starboard and the star count needed for a message to be sent there.
+
+> Example: `starboard set #starboard` will change the starboard channel to `#starboard`, and `starboard starcount 5` will make sure that a message will be sent to starboard only if the message gained 5 stars. 

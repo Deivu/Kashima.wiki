@@ -15,6 +15,7 @@
 |--------|-----|
 |`neko`| Everybody likes Neko. Do you hate Nekos? If you do, Pathetic *Kashima Looks Down on you*|
 |`waifuinsult`| Your waifu is nothing more than a trash. *grins*|
+|`baka` | Consists of Anime Girls that calls you an Idiot *grins*|
 |`delet`| Delet this bad pun message k thx.|
 |`nou`| Deflect them with the mighty NO U.|
 |`poi`| Poi? Poi Des? Yuudachi Poi Nandesuka??|
@@ -29,12 +30,13 @@
 |`trap`| **Smile, Sweet, Sister, Sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|
 |`realcat`| Who said we only have Nekopara installed!?|
 |`realdog`| Gives you a Random Dog Picture. Who said that we only have Nekos?|
+|`fbi`| Searches GIPHY for a random FBI Raid GIF.|
 
 # Image Generation Commands
 
 |Commands|Usage|
 |--------|-----|
-|`trashify`| Trashify the mentioned user!| 
+|`trashify`| Trashify the mentioned user!|
 |`mcachievement`| Generates a custom Achievement Get Minecraft picture.|
 |`belike`| Generates a random Be like Bill meme, changing the name on whatever you like.|
 |`stepped`| Generates a Stepped picture based on the avatar of the user you mentioned.|
@@ -53,7 +55,6 @@
 |Commands|Usage|
 |--------|-----|
 |`giphytrending`| Shows you a random GIF based on what GIFs are trending on GIPHY.|
-|`fbi`| Searches GIPHY for a random FBI Raid GIF.|
 
 # Interaction Commands
 
@@ -84,6 +85,10 @@
 |`slap`| Slap the mentioned user (Defaults to Kashima if you did not mention anyone)|
 |`cuddle`| Cuddles the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
 |`bite`| Bites the mentioned user (Defaults to *ehem ehem* if you did not mention anyone)|
+|`lick`| OwO, You taste good, So I want to lick you that hard uwu. |
+|`awoo`| Awoooo ? not sure about how I explain this....|
+|`owo`| OwO What is this? (Is the best explanation I can give)|
+
 
 # Avatar Commands
 

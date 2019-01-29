@@ -10,11 +10,9 @@ Currently only supports YouTube and [LISTEN.moe](https://listen.moe) streams.
 |`stop`| Stops the music and removes all the songs from queue. *See Note 2* & *Note 4*|
 |`voteskip`| Lets the users to vote, then skip the Current Song if they are in favor of skipping it.|
 |`votestop`| Lets the users to vote, then stop the Music Player if they are in favor of stopping it.|
-|`pause`| Pauses the Playback of the Music Player.|
-|`resume`| Resumes the Playback of the Music Player.|
-|`repeat`| Repeats the Playback of the Now Playing in the Music Player.|
-|`unrepeat`| Removes the Repeated Playback of the Now Playing in the Music Player.|
-|`bassboost`| Used to boost the Bass of Kashima's Player (Only Works for Music Player for Now).|
+|`pause`| Pauses the Playback of the Music Player. When music is paused, it will resume the music.|
+|`repeat`| Repeats the Playback of the Now Playing in the Music Player. If used when music is repeated, it will unrepeat the music. |
+|`volume`| Changes the volume of your playback. |
 |`playing`| Shows more details about the Current Song Playing.|
 |`queue`| Shows the queued music and the Now Playing on your server.|
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *Note 4*|

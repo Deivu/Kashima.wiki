@@ -3,23 +3,24 @@
 [![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com)
 [![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)](https://forthebadge.com)
 
+
 [✓] 24/7 Online.
 
 [✓] Easy to Use.
 
-[✓] Quality Osu Stats Searcher.
+[✓] Starboard Supported.
 
-[✓] Lots of Weaboo Love in it.
+[✓] Osu stats, AzurLane and Kancolle commands.
 
-[✓] LISTEN.moe Radio Support.
+[✓] Moderation and Logging system.
 
-[✓] Per-Server Custom Settings.
+[✓] High Quality Music Player.
 
-[✓] Azur Lane and Kancolle Ship-Girl Searcher Integration.
+[✓] LISTEN.moe Player Support.
 
-[✓] Feature Rich, Powerful, High Quality Music Player.
+[✓] Configurable Settings.
 
-[✓] Created and Maintained by the Owner Himself. 
+[✓] Created by a Weaboo Developer. 
 
 
 [![forthebadge](https://forthebadge.com/images/badges/built-by-developers.svg)](https://forthebadge.com)

@@ -10,6 +10,9 @@ Yes it is! But, always remember this: Opinions varies. I'd say Kashima is good, 
 ## Question: What can Kashima do?
 She can do a lot of things now, and you can see what she can do by using her help command.
 
+## Question: Why Kashima doesn't respond?
+Probably Permissions, give her "View Channel, Send Messages, Attach Files, Embed Links and Add Reactions". Also make sure the Channel Overrides is not messing her permissions on your server.
+
 ## Question: I am having problems with vote locked commands.
 If you have problems on vote system, make sure you checked the following. 
 1. Did you vote in the right account? To check, go to Kashima's voting page with Incognito mode or Private Mode, then login the right account there, if you can vote then you may have voted in wrong account.

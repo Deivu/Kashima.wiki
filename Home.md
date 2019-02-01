@@ -26,11 +26,9 @@
 [![forthebadge](https://forthebadge.com/images/badges/built-by-developers.svg)](https://forthebadge.com)
 [![forthebadge](https://forthebadge.com/images/badges/contains-cat-gifs.svg)](https://forthebadge.com)
 
-### Read our [[FAQ]] for common questions and answers.
+## Please Read [[FAQ]] to see if what you are looking for is here.
 
 ### Command List:
-> Note: Kashima needs `Send Messages`, `Embed Links` and `Attach Files` Permissions to work.
-
 > For Better Experience, here is her Invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
 
 * [[Commonly Used Commands]]

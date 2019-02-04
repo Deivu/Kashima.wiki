@@ -10,7 +10,7 @@ Misc Commands
 |`invitebusterset`| Turns off or Modify the level of the Invite Buster. |
 |`privatelogset`| Sends kick or ban related logs on the specified channel. |
 |`publiclogset`| Allows you to turn off or configure the channel for Mod-Logs. |
-|`welcomeset`| Allows you to turn off or configure the channel for Welcome Messages. |
+|`welcomeset`| Allows you to turn off or configure the channel for Welcome Messages. A channel mention for Channel based welcome, or the keyword 'direct' if you want Direct Message based welcome. |
 |`welcomemsg`| Kashima will let you specify what would be the Welcome Message in the server . Either a String or Embed_(See note 2)_. |
 |`msglogset`| Allows you to turn off or configure the channel for Message Logs. |
 |`memberlogset`| Sends member related logs (New Member, Member Left, Nickname Change and Role add / remove) to the specified channel. |

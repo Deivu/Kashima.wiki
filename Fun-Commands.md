@@ -24,7 +24,6 @@
 |`discordmeme`| Who Says Discord cannot have memes on its own!?|
 |`nani`| Shows you the Omae wa mou shindeiru meme from Fist of The North Star.|
 |`deredere`| DereDere's are cute, shows you a random picture of a DereDere Character in Anime.|
-|`kemonomimi`| A lot more nekos if you are not satisfied with `neko`|
 |`rem`| Rem, Your best girl is now on Discord. (If She is your best girl).|
 |`megumin`| EXPLUUUUUUUUUSION, Your Typical Megumi from Konosuba, Now In Discord.|
 |`trap`| **Smile, Sweet, Sister, Sadistic, SUPRISE HAH TRAP CARD ACTIVATED!**|

@@ -9,12 +9,7 @@
 
 
 ## Notes
-### Note 1
->The command's usage is `osu <type> <playername>` Where `<type>` refers to:
-```
-0 - osu! Standard
-1 - Taiko
-2 - CTB
-3 - Mania
-```
+### Note
+> This commands are documented in Kashima's help
+
 

@@ -22,4 +22,4 @@ If you have problems on vote system, make sure you checked the following.
 If you want, you can contact `@Saya#0113` in Discord. I always stay online as much as possible on our server which is the [FleetGirls Collection](https://discordapp.com/invite/8K59VdD)
 
 ## Question: What if my Question isn't in here?
-Join my Server which is the [FleetGirls Collection](https://discordapp.com/invite/8K59VdD) and look for #bot-support .channel.
+Join my Server which is the [FleetGirls Collection](https://discordapp.com/invite/FVqbtGu) and look for #bot-support .channel.

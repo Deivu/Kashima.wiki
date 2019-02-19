@@ -19,7 +19,7 @@ If you have problems on vote system, make sure you checked the following.
 2. Let it refresh, usually it takes about less than a minute up to 5 minutes, but it would depend on their servers on how fast they can give the data to us.
 
 ## Question: How can we get in touch with the developers?
-If you want, you can contact `@Saya#0113` in Discord. I always stay online as much as possible on our server which is the [FleetGirls Collection](https://discordapp.com/invite/8K59VdD)
+If you want, you can contact `@Saya#0113` in Discord. I always stay online as much as possible on our server which is the [FleetGirls Collection](https://discordapp.com/invite/FVqbtGu)
 
 ## Question: What if my Question isn't in here?
 Join my Server which is the [FleetGirls Collection](https://discordapp.com/invite/FVqbtGu) and look for #bot-support .channel.

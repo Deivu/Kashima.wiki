@@ -1,30 +1,24 @@
+## Features
 
-### Features:
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)](https://forthebadge.com)
+[✓] 99% Uptime.
 
+[✓] Configurable Moderation and Logging System.
 
-[✓] 24/7 Online.
+[✓] Unrestricted Music Player Queue.
 
-[✓] Easy to Use.
+[✓] High Quality Music Player. Supports Soundcloud and Youtube.
 
-[✓] Starboard Supported.
+[✓] LISTEN.moe Radio Support.
 
-[✓] Osu stats, AzurLane and Kancolle commands.
-
-[✓] Moderation and Logging system.
-
-[✓] High Quality Music Player.
-
-[✓] LISTEN.moe Player Support.
+[✓] Starboard System.
 
 [✓] Configurable Settings.
 
-[✓] Created by a Weaboo Developer. 
+[✓] Osu stats, AzurLane and Kancolle commands.
 
+[✓] Lots of Interaction and Fun Commands.
 
-[![forthebadge](https://forthebadge.com/images/badges/built-by-developers.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/contains-cat-gifs.svg)](https://forthebadge.com)
+[✓] Maintained by a Big Weeb Developer. 
 
 ## Please Read [[FAQ]] to see if what you are looking for is here.
 

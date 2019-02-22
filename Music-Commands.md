@@ -12,7 +12,7 @@ Supports Youtube, Soundcloud + Multiple Radio Stations.
 |`pause`| Pauses the Playback of the Music Player. When music is paused, it will resume the music.|
 |`repeat`| Changes the repeat mode of the current playback. The arguments is as follows, 'one' will repeat the Now Playing song, 'all' will loop the whole queue and 'off' disables it. |
 |`volume`| Changes the volume of your playback. |
-|`queue`| Shows the queued music and the Now Playing on your server.|
+|`queue`| Shows the queued songs in your server. |
 |`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *Note 4*|
 
 ## Internet Radio

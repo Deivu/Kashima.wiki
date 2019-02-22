@@ -4,9 +4,9 @@ These commands are not available for normal use. They are used for debugging and
 
 |Commands|Usage|
 |--------|-----|
-|`reboot`| Kashima will commence reboot.|
-|`eval`| Some dangerous stuff that I can't let you touch, but for a good reason, because this command exposes the internals of Kashima.|
-|`say`| Lets Kashima say something I told her.|
-|`reload`| Reloads a command. |
-|`dump` | Creates a heapdump, Yay. |
+|`reboot`| Reboots the qt bot. |
+|`eval`| Used for Debugging of Developers, not for normal usage. |
+|`say`| Used if we want Kashima to mimic what we typed. |
+|`reload`| Reloads a command in all shards. |
+|`dump` | Creates a heapdump that can be used to inspect for memory leaks. |
 

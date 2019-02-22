@@ -8,7 +8,7 @@
 
 [✓] High Quality Music Player. Supports Soundcloud and Youtube.
 
-[✓] LISTEN.moe Radio Support.
+[✓] Multiple Internet radio station support.
 
 [✓] Starboard System.
 

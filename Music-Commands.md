@@ -7,25 +7,25 @@ Supports Youtube, Soundcloud + Multiple Radio Stations.
 |--------|-----|
 |`play`| Plays a particular YouTube or Soundcloud link right in your Voice Channel. Search term is currently limited to Youtube only for now. *See Note 1* & *Note 4*|
 |`skip`| Skips the current song and plays the next in queue. *See Note 1* & *Note 3*|
-|`voteskip`| Lets the users to vote, then skip the Current Song if they are in favor of skipping it.|
-|`votestop`| Lets the users to vote, then stop the Music Player if they are in favor of stopping it.|
-|`pause`| Pauses the Playback of the Music Player. When music is paused, it will resume the music.|
-|`repeat`| Changes the repeat mode of the current playback. The arguments is as follows, 'one' will repeat the Now Playing song, 'all' will loop the whole queue and 'off' disables it. |
-|`volume`| Changes the volume of your playback. |
-|`queue`| Shows the queued songs in your server. |
-|`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *Note 4*|
+|`voteskip`| Lets the users to vote, then skip the Current Song if they are in favor of skipping it. *See Note 4*|
+|`votestop`| Lets the users to vote, then stop the Music Player if they are in favor of stopping it. *See Note 4*|
+|`pause`| Pauses the Playback of the Music Player. When music is paused, it will resume the music. *See Note 4* |
+|`repeat`| Changes the repeat mode of the current playback. The arguments is as follows, 'one' will repeat the Now Playing song, 'all' will loop the whole queue and 'off' disables it. *See Note 4* |
+|`volume`| Changes the volume of your playback. *See Note 4* |
+|`queue`| Shows the queued songs in your server. *See Note 4* |
+|`shuffle`| Shuffles the queue, except the Now Playing and the song after it. *See Note 3* & *See Note 4*|
 
 ## Internet Radio
 |Commands|Usage|
 |--------|-----|
-|`radio`| Play's a specific internet radio station right in your Voice Channel.|
+|`radio`| Play's a specific internet radio station right in your Voice Channel. *See Note 4*|
 
 ## Internet Radio and Music Player Commands
 |Commands|Usage|
 |--------|-----|
 |`stop`| Stops the music and removes all the songs from queue. *See Note 1* & *Note 3*|
-|`eq`| Using this command without arguments will show your current EQ settings. '-m <band> <gain in percent>' will change the specifc band value. '-reset' will reset the eq to default. '-set' will apply the changes from -m. *See Note 5*|
-|`playing`| Shows the Now Playing song of the queue. If used while playing a radio, shows the current track of the radio. |
+|`eq`| Using this command without arguments will show your current EQ settings. '-m <band> <gain in percent>' will change the specifc band value. '-reset' will reset the eq to default. '-set' will apply the changes from -m. *See Note 4* & *See Note 5*|
+|`playing`| Shows the Now Playing song of the queue. If used while playing a radio, shows the current track of the radio. *See Note 4*|
 
 ## Notes:
 

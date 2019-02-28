@@ -34,3 +34,7 @@
 * [[Game Commands]]
 * [[NSFW Commands]]
 * [[Developer Only Commands]]
+
+
+### Donating to Kashima
+Refer to [[Donation Links]]

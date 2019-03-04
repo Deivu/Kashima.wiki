@@ -2,6 +2,3 @@ If you wish to support Kashima, or give the developers some candy, here are her 
 
 ### Patreon
 Link [Here](https://www.patreon.com/user?u=12059417)
-
-### Paypal
-Link [Here](https://www.paypal.me/LowQualitySenpai)

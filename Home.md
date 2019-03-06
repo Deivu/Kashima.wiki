@@ -20,11 +20,12 @@
 
 [✓] Maintained by a Big Weeb Developer. 
 
-## Please Read [[FAQ]] to see if what you are looking for is here.
-
-### Command List [Outdated as of March 03 2018 To Be Updated]:
+### Please Read [[FAQ]] to see if what you are looking for is here.
+### Command List [Outdated as of March 03 2018]
 ### Please use the help command until the wiki is updated
-> For Better Experience, here is her Invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
+### To know your prefix and how to use Kashima, Just mention her
+
+> For better experience, here is her invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
 
 * [[Commonly Used Commands]]
 * [[Fun Commands]]

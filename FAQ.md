@@ -11,7 +11,13 @@ Yes it is! But, always remember this: Opinions varies. I'd say Kashima is good, 
 She can do a lot of things now, and you can see what she can do by using her help command.
 
 ## Question: Why Kashima doesn't respond?
-Probably Permissions, give her "View Channel, Send Messages, Attach Files, Embed Links and Add Reactions". Also make sure the Channel Overrides is not messing her permissions on your server.
+Permissions, Check your Channel Overrides and Role Permissions and make sure Kashima have these basic permissions
+### View Channel
+### Send Message
+### Embed Links
+### Attach Files
+### Use External Emojis
+If she don't have even one of that permissions, she will not respond because she needs those basic permissions to work without problems
 
 ## Question: I am having problems with vote locked commands.
 If you have problems on vote system, make sure you checked the following. 

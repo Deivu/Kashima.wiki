@@ -22,21 +22,6 @@
 
 > For better experience, here is her invite with all the permissions she needs [Click Me](https://discordapp.com/oauth2/authorize?client_id=424137718961012737&scope=bot&permissions=305524166)
 
-### Please Read [[FAQ]] to see if what you are looking for is here.
-### Command List [Outdated as of March 03 2018]
-### Please use the help command until the wiki is updated
-### To know your prefix and how to use Kashima, Just mention her
+### Questions? Try reading our [[FAQ]] to see if what you are looking for is here.
 
-* [[Commonly Used Commands]]
-* [[Fun Commands]]
-* [[Music Commands]]
-* [[Kashima's Voice Box]]
-* [[Moderator Commands]]
-* [[Per Server Configuration Commands]]
-* [[Game Commands]]
-* [[NSFW Commands]]
-* [[Developer Only Commands]]
-
-
-### Donating to Kashima
-Refer to [[Donation Links]]
+### Kashima's commands could be found in her help command, which can be accessed via mentioning her if you do not know what is her prefix.
